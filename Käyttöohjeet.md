@@ -4,7 +4,7 @@ Tervetuloa käyttämään kirjallisten todisteiden erottajaa! Seuraavassa on lyh
 
 ## Yleisnäkymä
 
-![Yleisnäkymä](https://user-images.githubusercontent.com/68636441/103298683-857f4580-4a03-11eb-9f10-a6e107644daa.png)
+![Yleisnäkymä](https://user-images.githubusercontent.com/68636441/103386133-04f53d80-4b06-11eb-819c-1e3c00181770.png)
 
 ### Selitykset
 1. Valikko lisensseille ja käyttöohjeille

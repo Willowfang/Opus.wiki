@@ -1,1 +1,1 @@
-
+Check out the [User Manual](https://willowfang.github.io/Opus/)!
